@@ -1,0 +1,53 @@
+** start of index.html **
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>รีวิวภาพยนตร์: Rise Beyond - พลิกโฉมโลก</title>
+    <style>
+        body { font-family: sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; }
+        img { max-width: 100%; height: auto; display: block; margin-bottom: 20px; }
+        .rating-stars { color: gold; font-size: 1.5em; vertical-align: middle; margin-right: 5px; }
+        ul { list-style-type: none; padding-left: 0; }
+        li { margin-bottom: 8px; }
+    </style>
+</head>
+<body>
+
+    <main>
+        <h1>Rise Beyond: พลิกโฉมโลก</h1>
+        
+        <img 
+            src="https://cdn.freecodecamp.org/curriculum/labs/rise-beyond-2.png" 
+            alt="ภาพโปสเตอร์ภาพยนตร์ Rise Beyond แสดงตัวละครหลักยืนอยู่หน้าท้องฟ้ายามค่ำคืนที่เต็มไปด้วยเทคโนโลยีล้ำสมัย"
+        >
+
+        <p>
+            เรื่องราวของ ดร. เอเลน่า รีด นักวิทยาศาสตร์ผู้ทุ่มเทให้กับการพัฒนาพลังงานสะอาดเพื่อช่วยโลก แต่การค้นพบของเธอได้นำเธอไปสู่การเผชิญหน้ากับอิทธิพลมืดที่พยายามหยุดยั้งความก้าวหน้าของมนุษยชาติ ภาพยนตร์เรื่องนี้เป็นมหากาพย์ไซไฟที่เต็มไปด้วยฉากแอ็คชั่นสุดตระการตาและการสำรวจทางปรัชญาเกี่ยวกับอนาคตของเทคโนโลยี
+        </p>
+
+        <p>
+            <strong>Movie Rating:</strong>
+            
+            <span class="rating-stars" aria-hidden="true">⭐⭐⭐⭐⭐⭐⭐⭐⭐☆</span>
+            
+            (9.2/10)
+        </p>
+
+        <h2>Cast Members</h2>
+
+        <ul>
+            <li><strong>James Holloway</strong> as Ethan Carter</li>
+            <li><strong>Lana Pierce</strong> as Dr. Elena Reed</li>
+            <li><strong>Victor Chen</strong> as General Kael</li>
+            <li><strong>Maria Santos</strong> as A.I. Nova</li>
+        </ul>
+    </main>
+
+</body>
+</html>
+
+** end of index.html **
+
